@@ -1,11 +1,11 @@
 package com.threads;
 
-public class MyThread01 extends Thread {
+public class MyThread1 extends Thread {
 
 	public static void main(String[] args) {
 
-	  MyThread01 m = new MyThread01();
-	  MyThread01 m1 = new MyThread01();
+	  MyThread1 m = new MyThread1();
+	  MyThread1 m1 = new MyThread1();
 	  m.start();
 	  m1.start();
 	}
